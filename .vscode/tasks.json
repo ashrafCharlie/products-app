@@ -28,7 +28,7 @@
       "dependsOrder": "sequence",
       "problemMatcher": [],
       "runOptions": {
-        "runOn": "folderOpen"
+        "runOn": "default"
       },
       "hide": true
     }
